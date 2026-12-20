@@ -4,3 +4,4 @@
 - `1-listit`: displays the contents list of the current directory.
 - `3-listfiles`: displays the contents of the current directory in a long format.
 - `4-listmorefiles`: displays the contents of the current directory, including hidden files, in a long format.
+- `5-listfilesdigitonly`: displays the contents of the current directory in a long format, including hidden files, with user and group IDs shown numerically.
