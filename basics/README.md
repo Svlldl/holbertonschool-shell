@@ -11,3 +11,4 @@
 - `9-firstdirdeletion`: deletes the directory `my_first_directory` in the `/tmp` directory.
 - `10-back`: changes the working directory to the previous one.
 - `11-lists`: lists all files, including hidden ones, in long format for the current directory, the parent directory and the `/boot` directory, in this order.
+- `13-symbolic_link`: creates a symbolic link to `/bin/ls` named `__ls__` in the current working directory.
