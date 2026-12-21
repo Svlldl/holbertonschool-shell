@@ -13,3 +13,4 @@
 - `11-lists`: lists all files, including hidden ones, in long format for the current directory, the parent directory and the `/boot` directory, in this order.
 - `13-symbolic_link`: creates a symbolic link to `/bin/ls` named `__ls__` in the current working directory.
 - `13-symbolic_link`: creates a symbolic link to `/bin/ls` named `__ls__` in the current working directory.
+- `14-copy_html`: copies all HTML files from the current directory to its parent directory, only if they do not exist there or are newer.
