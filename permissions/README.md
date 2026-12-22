@@ -11,3 +11,4 @@
 - `8-James_Bond`: gives all permissions on hello to other users only.
 - `9-John_Doe`: sets the mode of hello to -rwxr-x-wx.
 - `10-mirror_permissions`: sets the mode of hello to the same mode as olleh.
+- `11-directories_permissions`: adds execute permission to all subdirectories for everyone.
