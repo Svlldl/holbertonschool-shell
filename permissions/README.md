@@ -8,3 +8,4 @@
 - `5-execute`: adds execute permission to the owner of the file hello.
 - `6-multiple_permissions`: adds execute permission to owner and group, and read permission to others, on hello.
 - `7-everybody`: adds execute permission to owner, group and others on hello.
+- `8-James_Bond`: gives all permissions on hello to other users only.
